@@ -1,0 +1,15 @@
+# Trained models — regenerable via train.py, too big for GitHub (>100MB)
+*.joblib
+outputs/models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+
+# OS
+.DS_Store
